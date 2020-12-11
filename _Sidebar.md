@@ -7,3 +7,5 @@
 > [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
 
 > [Problem Statement](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Problem-Statement)
+
+> [Design](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Design)

@@ -1,5 +1,5 @@
 **Welcome**
-* [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
+> [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
 **Getting Started**
 > [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)

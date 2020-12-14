@@ -11,3 +11,6 @@
 > [Design](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Design)
 
 > [Development](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development)
+
+1. Developer Guide
+2. User Manual

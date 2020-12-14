@@ -39,3 +39,8 @@ File and Folder Structure Organization:
 6.src: It includes all the .c files. Those are all the main functions implemented and be used in our game. 
 
 7.test: It contains functions that test the validity of our functions in src folder.
+
+
+## User Manual
+
+HERE WE SHOULD TELL THE USER WHAT SHE OR HE NEEDS TO DOWNLOAD AND ALL THE STEPS REGARDING THAT.

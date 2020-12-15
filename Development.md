@@ -44,3 +44,5 @@ File and Folder Structure Organization:
 ## User Manual
 
 HERE WE SHOULD TELL THE USER WHAT SHE OR HE NEEDS TO DOWNLOAD AND ALL THE STEPS REGARDING THAT.
+First and foremost, you need to set up SDL 2 on MinGW.
+please refer to http://lazyfoo.net/tutorials/SDL/01_hello_SDL/windows/mingw/index.php for instructions in detail.

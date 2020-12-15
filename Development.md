@@ -18,6 +18,12 @@ For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to followin
 
 6. Add path "C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin" to "Path" in System variables.
 
+7. Launch cmd window, direct to path of the project
+
+8. execute command "make"
+
+9. run main.exe in the bin directory of the project to run the program.
+
 
 File and Folder Structure Organization:
 

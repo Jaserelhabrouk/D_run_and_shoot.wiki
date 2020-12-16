@@ -1,5 +1,7 @@
 ## Developer Guide
 
+
+***
 For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to following steps:
 
 1. Download Development Libraries for SDL 2 from following websites
@@ -20,9 +22,11 @@ For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to followin
 
 7. Launch cmd window, direct to path of the project
 
-8. execute command "make"
+8. execute command "mingw32-make"
 
 9. run main.exe in the bin directory of the project to run the program.
+
+***
 
 
 File and Folder Structure Organization:

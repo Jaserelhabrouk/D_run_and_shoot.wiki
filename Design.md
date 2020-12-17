@@ -11,8 +11,6 @@ In each section you will see the flow diagram of the main function and different
 
 ### Menu Flow Char
 
-![menu](https://github.com/RWTH-EBC/AixLib/files/5712639/menu.pdf)
-
 ![Capture](https://user-images.githubusercontent.com/72503071/102123994-f13aad80-3e5c-11eb-8267-e309efbec055.JPG)
 
 The above shown diagram explains the flow of our program since execution starts until it finishes. Initially, we print a menu for the game. There are multiple choices on the game menu and user can go through each of them and press enter to select one. So, program is waiting for the user to press up/down/enter key. Showing the menu items is handle in a graphic library (SDL). Next step decides what to do based on the user’s choice. As we’ve seen in the flowchart, we may go on six different scenarios: user manual, single player, multiplayer, options, credit and end game/exit which will be

@@ -7,6 +7,8 @@ Here interested developers can find the architecture of the game which is separa
 * Multi player
 * Options
 
+In each section you will see the flow diagram of the main function and different blocks which execute smaller functionalities. Also the name of functions which is used in each section is mentioned. You can find a more complete documentation showing flow charts, structures, and functions prototypes in [deliverable2]().
+
 ### Menu Flow Chart
 
 ![Capture](https://user-images.githubusercontent.com/72503071/102123994-f13aad80-3e5c-11eb-8267-e309efbec055.JPG)

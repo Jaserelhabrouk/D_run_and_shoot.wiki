@@ -1,6 +1,14 @@
 Welcome to the Run_and_Shoot wiki!
 
-Run_and_Shoot Game is a game written in C Programming language. It is designed to entertain users.
+Run_and_Shoot Game is a game written in C Programming language. It's purpose is to entertain users.
+
+To compile and run this application successfully the user need to have SDL2 and SDL2_ttf library installed. 
+
+Run and Shoot is developed under Mac OS X and Linux.
+
+A complete description about the game, user guide, an development guide is provided here.
+
+Here you can find the project repository link : https://github.com/Jaserelhabrouk/D_run_and_shoot
 
 As game starts, the user will see a menu window with some items on that. The user will be able to choose between the items which are as follows: user manual, single player, multi player, options, credit, exit.
 
@@ -10,8 +18,7 @@ In multiplayer mode, the user will see the map which has two players. The player
 
 In option mode, user will be able to choose between different map.
 
-A complete description will be provided in the user guid section.
 
-Run and Shoot is developed under Mac OS X and Linux.
 
-Project Repository link : https://github.com/Jaserelhabrouk/D_run_and_shoot
+
+

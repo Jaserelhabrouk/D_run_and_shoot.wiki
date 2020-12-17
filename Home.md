@@ -1,10 +1,10 @@
 Welcome to the Run_and_Shoot wiki!
 
-Run_and_Shoot Game is a game written in C Programming language. It's purpose is to entertain users.
+Run_and_Shoot application is a game written in C Programming language. It's purpose is to entertain users.
 
 To compile and run this application successfully the user need to have SDL2 and SDL2_ttf library installed. 
 
-Run and Shoot is developed under Mac OS X and Linux.
+Run and Shoot is developed under Mac OS and Linux.
 
 A complete description about the game, user guide, an development guide is provided here.
 

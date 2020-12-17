@@ -9,8 +9,6 @@
 
 > [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)
 
-> [Development](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development)
-
 
 ### Before you play 
 

@@ -33,7 +33,7 @@ File and folder structure organization:
 
 5. lib: This folder contains library files used in the project. We are using SDL2 and SDL2_ttf submodules.
 
-6. src: It includes all the .c files. Those are all the main functions implemented and be used in our game. 
+6. src: It includes all the .c files. Those are all the functions including main.c implemented and be used in our game. 
 
 7. test: It contains functions that test the validity of our functions in src folder.
 

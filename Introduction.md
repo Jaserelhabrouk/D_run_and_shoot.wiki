@@ -12,7 +12,7 @@ In single player mode, the user will be able to see a game map and its entities.
 
 In multiplayer mode, the user will see the map which has two players. The player which reach the goal sooner will be the winner. The one which lost all its heart sooner will be out of the game. In addition, each player will be able to shoot the other.
 
-In option mode, user will be able to choose between different map.
+In option mode, user will be able to choose between different map. There are three different levels: easy, intermediate, and hard.
 
 In the following we stated the rules of the game under which we will design an application.
 

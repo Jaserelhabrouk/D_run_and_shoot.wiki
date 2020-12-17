@@ -1,0 +1,1 @@
+In the current release in multi player mode, both players are using the same keyboard but it can be improved to be an online multiplayer game. 

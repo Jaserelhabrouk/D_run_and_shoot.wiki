@@ -11,8 +11,6 @@
 
 > [Development](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development)
 
-* Developer Guide
-* User Manual
 
 ### Before you play 
 

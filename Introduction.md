@@ -6,4 +6,4 @@ The Purpose of the game is playing game and have some fun time with friends.
 The functionalities designed for the game are as follows:
 1. You can choose whether to play the game with one player or two.
 2. You can set the difficulty of the game to have more challenge.
-3. You can select a different map to play the game on.
+

@@ -1,6 +1,6 @@
-For this project, our group with four members decided to develop it with two phases.
+This project has been developed in two phase.
 * First release
-> for this developing phase, we designed and accomplished several fundamental features, including reading basic data for a given map, printing/operating the main menu, updating the positions of the player/barriers/arrows within the scale of the chosen map, generating the overall view of the map with all elements, judging if the player is hit by arrows or not and getting the conclusion of whether winning or losing the game accordingly.
+In this phase, we designed and accomplished several fundamental features. The main menu including user manual, single player, credit, and exit are developed in this phase. Each functionality uses different sub functions to serve its purpose.
 
 * Second release
-> for this part, we mainly accomplished more advanced features like providing options in menu for operators to set the difficulty level of the game, enabling the multi-player playing mode where two players compete with each other to see who will be the winner.
+In this phase, we mainly accomplished more advanced features. First, adding options item to menu, giving the opportunity to choose between different game difficulties. Then, adding multiplayer mode in which two players compete each other to reach the goal. Another important feature added to this part is the ability of each player to shoot.

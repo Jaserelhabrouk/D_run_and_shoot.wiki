@@ -1,5 +1,5 @@
-## Requirements
 
+### Windows
 ***
 For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to following steps:
 

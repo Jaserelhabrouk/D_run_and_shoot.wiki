@@ -1,5 +1,4 @@
-**Welcome**
-> [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
+> [Welcome to the Run_and_Shoot!](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
 > [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
 

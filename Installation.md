@@ -1,4 +1,28 @@
+### Mac and Linux
+***
+1. Download and install SDL2 library using the following links:
 
+* [SDL2](https://www.libsdl.org/download-2.0.php)
+* [SDL2-ttf](https://www.libsdl.org/projects/SDL_ttf/)
+* [Installation](https://wiki.libsdl.org/Installation)
+
+2. Lunch the Terminal and use the following commands to clone the game repository, compile and run the program.
+
+```sh
+$ git clone https://github.com/Jaserelhabrouk/D_run_and_shoot repo
+$ cd repo
+$ make
+$ bin/main
+```
+3. To clean the repository
+```sh
+$ make clean
+```
+4. To create .html page for doxegen comments use the following commands.
+```sh
+$ doxygen
+$ open doc/html/index.html
+```
 ### Windows
 ***
 For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to following steps:
@@ -23,5 +47,12 @@ For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to followin
 8. execute command "mingw32-make"
 
 9. run main.exe in the bin directory of the project to run the program.
+
+```sh
+$ git clone https://github.com/Jaserelhabrouk/D_run_and_shoot repo
+$ cd repo
+$ mingw32-make
+$ bin/main.exe
+```
 
 ***

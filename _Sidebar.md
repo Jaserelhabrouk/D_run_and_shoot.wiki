@@ -1,6 +1,6 @@
 > [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
-> [Getting started](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
+> [About](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
 > [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
 

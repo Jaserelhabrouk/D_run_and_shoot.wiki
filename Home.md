@@ -10,6 +10,8 @@ In multiplayer mode, the user will see the map which has two players. The player
 
 In option mode, user will be able to choose between different map.
 
-A complete description will be provided in the user manul section.
+A complete description will be provided in the user guid section.
+
+Run and Shoot is developed under Mac OS X and Linux.
 
 Project Repository link : https://github.com/Jaserelhabrouk/D_run_and_shoot

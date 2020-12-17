@@ -1,9 +1,17 @@
-The Purpose of the game is playing game and have some fun time with friends.
+Games are usually designed to entertain people. Now with COVID-19 pandemic all over the world, an amusing game which people can play when there is a lockdown or they cannot spend much time outside may be a little help to facilitate this situation for them. We tried to design a game which you can either play individually or you can play with a friend on one computer which brings lots of fun and laughter.
+
+Run_and_shoot is a game with a predefined set of maps with some elements. These elements are:
+- one player in single-player mode and two player in multi-player mode.
+- a goal in a specified position on the map
+- a set of barriers and a set of arrows 
+
+In the following we stated the rules of the game under which we will design an application.
 
 * The rule of the game is that the player is able to move in different directions in order to avoid moving barriers and arrows and try its best to get to the destination to win the game. 
 * If the player was hit by the moving arrow, then the heart number representing the life of the player was decreased by 1. And if the heart number was 0, then the game would be over. On the other hand, if the player managed to reach the goal, then he'd win the game.
 
-The functionalities designed for the game are as follows:
-1. You can choose whether to play the game with one player or two.
-2. You can set the difficulty of the game to have more challenge.
+* In single player mode, the player needs to reach the goal before it loses all of its hearts (Initially 3 hearts)
+* In multiplayer mode, the first player reaches the goal would be a winner. In this phase, players should avoid bullets from opponent in addition to arrows.
+* You can set the difficulty of the game to have more challenge.
+
 

@@ -1,6 +1,3 @@
-
-## How to Play
-
 In order to play the game you should use keys on your keyboard. 
 
 ### Single Player Mode:

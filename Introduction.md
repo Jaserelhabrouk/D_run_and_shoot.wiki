@@ -1,9 +1,10 @@
 Games are usually designed to entertain people. Now with COVID-19 pandemic all over the world, an amusing game which people can play when there is a lockdown or they cannot spend much time outside may be a little help to facilitate this situation for them. We tried to design a game which you can either play individually or you can play with a friend on one computer which brings lots of fun and laughter.
 
 Run_and_shoot is a game with a predefined set of maps with some elements. These elements are:
-- one player in single-player mode and two player in multi-player mode.
-- a goal in a specified position on the map
-- a set of barriers and a set of arrows 
+- One player in single-player mode and two player in multi-player mode.
+- A goal in a specified position on the map
+- A set of barriers and a set of arrows 
+- A heart symbol along with a number showing the player's heart.
 
 As game starts, the user will see a menu window with some items on that. The user will be able to choose between the items which are as follows: user manual, single player, multi player, options, credit, exit.
 

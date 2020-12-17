@@ -6,7 +6,8 @@ To compile and run this application successfully the user need to have SDL2 and 
 
 Run and Shoot is developed under Mac OS and Linux.
 
-A complete description about the game, user guide, an development guide is provided here.
+You can find a complete description about the game, user guide, an development guide is the following link:
+https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki
 
 Here you can find the project repository link : https://github.com/Jaserelhabrouk/D_run_and_shoot
 

@@ -9,10 +9,11 @@ Here interested developers can find the architecture of the game which is separa
 
 In each section you will see the flow diagram of the main function and different blocks which execute smaller functionalities. Also the name of functions which is used in each section is mentioned. You can find a more complete documentation showing flow charts, structures, and functions prototypes in [deliverable2]().
 
-### Menu Flow Chart
+### Menu Flow Char
+
+[menu](https://github.com/RWTH-EBC/AixLib/files/5712639/menu.pdf)
 
 ![Capture](https://user-images.githubusercontent.com/72503071/102123994-f13aad80-3e5c-11eb-8267-e309efbec055.JPG)
-
 
 The above shown diagram explains the flow of our program since execution starts until it finishes. Initially, we print a menu for the game. There are multiple choices on the game menu and user can go through each of them and press enter to select one. So, program is waiting for the user to press up/down/enter key. Showing the menu items is handle in a graphic library (SDL). Next step decides what to do based on the user’s choice. As we’ve seen in the flowchart, we may go on six different scenarios: user manual, single player, multiplayer, options, credit and end game/exit which will be
 explained in detail in the coming sections. In the following there are functions we used for main menu.

@@ -2,9 +2,9 @@
 > [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
 **Getting Started**
-> [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)
-
 > [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
+
+> [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)
 
 > [Problem Statement](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Problem-Statement)
 

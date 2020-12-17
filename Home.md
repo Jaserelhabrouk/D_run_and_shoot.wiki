@@ -4,11 +4,11 @@ Run_and_Shoot application is a game written in C Programming language. It's purp
 
 To compile and run this application successfully the user need to have SDL2 and SDL2_ttf library installed. 
 
-Run and Shoot is developed under Mac OS and Linux.
+Run and Shoot is developed under Mac OS, Linux, and Windows.
 
-You can find a complete description about the game, user guide, an development guide is the following link:
-https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki
+You can find a complete description about the game, user guide, an development guide in its [Wiki](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki) page.
 
-Here you can find the project repository link : https://github.com/Jaserelhabrouk/D_run_and_shoot
+To find the game repository please click on [Run_and_shoot](https://github.com/Jaserelhabrouk/D_run_and_shoot)
+
 
 

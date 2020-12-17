@@ -5,7 +5,6 @@ For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to followin
 
 1. Download Development Libraries for SDL 2 from following websites
 * http://libsdl.org/release/SDL2-devel-2.0.12-mingw.tar.gz
-* http://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.5-mingw.tar.gz
 * http://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-devel-2.0.15-mingw.tar.gz
 
 2. Unzip and copy all included content of sub folder as "x86_64-w64-mingw32" respectively to C:\mingw_dev_lib

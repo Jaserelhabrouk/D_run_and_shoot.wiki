@@ -1,11 +1,10 @@
 > [Home](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki)
 
-> [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
 
 ### Introduction 
 
+> [Introduction](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Introduction)
 
-> [Problem Statement](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Problem-Statement)
 
 > [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)
 

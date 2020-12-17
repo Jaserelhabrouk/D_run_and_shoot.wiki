@@ -1,3 +1,10 @@
+Here developers can find the architecture of the game which is separated to 4 different section.
+
+* Menu
+* Single player
+* Multi player
+* Options
+
 ### Menu Flow Chart
 
 ![Capture](https://user-images.githubusercontent.com/72503071/102123994-f13aad80-3e5c-11eb-8267-e309efbec055.JPG)

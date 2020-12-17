@@ -9,7 +9,7 @@
 > [Development Phase](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Development-phases)
 
 ### User Guide
-> [Getting Start](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Getting-Start)
+> [Installation](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Installation)
 
 > [User Manual](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/User-Menual)
 

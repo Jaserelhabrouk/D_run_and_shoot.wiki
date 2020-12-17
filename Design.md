@@ -1,4 +1,6 @@
-Here developers can find the architecture of the game which is separated to 4 different section.
+# Overview
+
+Here interested developers can find the architecture of the game which is separated to 4 different section.
 
 * Menu
 * Single player

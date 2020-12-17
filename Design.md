@@ -58,10 +58,18 @@ This flowchart shows a Multi Player mode of the game. It basically looks like si
 
 * **generate_view_multi**: This function is to generate a graphic map using updated information.
 
-* **shoot**: * This function generates a bullet in the player's current position and initialize the speed and direction.
+* **shoot**: This function generates a bullet in the player's current position and initialize the speed and direction.
 
 * **update_bullet**: This function shoot a bullet in a direction in which an opponent exists.
 
 * **is_bullet_hit**: This function checks if the player is hit by opponent's bullet.
+
+### Option Flowchart
+
+![image](https://user-images.githubusercontent.com/72503071/102513041-f5a2d880-409f-11eb-821d-6c0f05ba3e32.png)
+
+This flow chart explains all the steps happening on the options block. Initially, options items which are game difficulties are printed for the user. Next, according to the user input key the program goes to one of the following states: Enter key, Choose one difficulty level between easy, intermediate, and hard items and go back to menu. Up/down key, go up and down between option’s items. The selected difficulty is used to do the single-player and multi-player setup later.
+
+* **print_options**: Prints the game different difficulty options on an SDL window.
 
 

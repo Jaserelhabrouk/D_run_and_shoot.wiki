@@ -28,4 +28,4 @@
 
 ### Demo
 
-> [Testing](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Demo)
+> [Demo](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Demo)

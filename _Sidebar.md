@@ -24,7 +24,7 @@
 
 > [Testing](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Testing)
 
-> [Future Works](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Future_works)
+> [Future Works](https://github.com/Jaserelhabrouk/D_run_and_shoot/wiki/Future work)
 
 ### Demo
 

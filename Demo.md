@@ -1,8 +1,7 @@
-Here you can see a demo of Run and Shoot game.
-
+<!-- blank line -->
 <figure class="video_container">
-  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
-    <source src="https://youtu.be/Mjlsmets--0" type="video/mp4">
-  </video>
+  <iframe src="https://www.youtube.com/embed/enMumwvLAug" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
+<!-- blank line -->
+
 

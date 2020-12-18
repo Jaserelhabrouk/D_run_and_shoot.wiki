@@ -48,11 +48,4 @@ For Windows, you need to set up SDL 2 on MinGW firstly. Please refer to followin
 
 9. run main.exe in the bin directory of the project to run the program.
 
-```sh
-$ git clone https://github.com/Jaserelhabrouk/D_run_and_shoot repo
-$ cd repo
-$ mingw32-make
-$ bin/main.exe
-```
-
 ***

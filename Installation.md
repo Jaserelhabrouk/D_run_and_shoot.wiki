@@ -4,7 +4,7 @@
 
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [SDL2-ttf](https://www.libsdl.org/projects/SDL_ttf/)
-* [Installation](https://wiki.libsdl.org/Installation)
+* [Installation guide](https://wiki.libsdl.org/Installation)
 
 2. Lunch the Terminal and use the following commands to clone the game repository, compile and run the program.
 

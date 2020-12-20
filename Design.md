@@ -7,7 +7,7 @@ Here interested developers can find the architecture of the game which is separa
 * Multi player
 * Options
 
-In each section you will see the flow diagram of the main function and different blocks which execute smaller functionalities. Also the name of functions which is used in each section is mentioned. You can find a more complete documentation showing flow charts, structures, and functions prototypes in [deliverable2]().
+In each section you will see the flow diagram of the main function and different blocks which execute smaller functionalities. Also the name of functions which is used in each section is mentioned. You can find a more complete documentation showing flow charts, structures, and functions prototypes in [deliverable2](https://github.com/Jaserelhabrouk/D_run_and_shoot/blob/main/doc/deliverable2/deliverable2.pdf).
 
 ### Menu Flow Char
 
